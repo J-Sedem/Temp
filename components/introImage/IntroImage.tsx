@@ -6,10 +6,10 @@ interface IntroImageProps {
 const IntroImage: React.FC<IntroImageProps> = ({ title, desc }) => {
     return (
         <div
-            className='flex flex-col w-full bg-[url("/collaboration.png")] bg-cover bg-center h-[185px]'
+            className='flex flex-col-reverse w-full bg-[url("/collaboration.png")] bg-cover bg-center h-[185px] min-[720px]:h-[300px]'
         >
-            <p className='mt-20 ml-4 text-(--grayscale-neutral-100) leading-[18.5px] font-bold pt-3 mb-1'>{title}</p>
-            <p className='ml-4 text-[var(--base-white)] font-semibold leading-[24.3px] mb-3'>{desc}</p>
+            <p className='ml-3 text-[var(--base-white)] font-semibold leading-[14.3px] mb-4 text-[13px] min-[720px]:text-[20px]'>{desc}</p>
+            <p className='mb-1 ml-3 text-(--grayscale-neutral-100) text-[12px] leading-[18.5px] font-bold pt-3 min-[720px]:mb-4'>{title}</p>
         </div>
     )
 }
