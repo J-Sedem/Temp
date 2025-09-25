@@ -1,9 +1,16 @@
-const IntroImage = () => {
+interface IntroImageProps {
+    title: string;
+    desc: string
+}
+
+const IntroImage: React.FC<IntroImageProps> = ({ title, desc }) => {
     return (
-        <article className='intro'>
-            <h3 className='font-semibold leading-[27px] text-[#08283B] text-[20px] mb-1' >Gain Clear Insights Into Your Licensing Costs With AWS OLA</h3>
-            <p className='font-normal leading-[21.6px] text-[16px] text-(--grayscale-base-black) mb-8'>AWS Optimization and Licensing Assessments (OLA) provide a clear and actionable view of your current on-premise and cloud environments. Together, we identify opportunities to cut expenses, streamline resources, and efficiently transition licenses.</p>
-        </article>
+        <div
+            className='flex flex-col w-full bg-[url("/collaboration.png")] bg-cover bg-center h-[185px]'
+        >
+            <p className='mt-20 ml-4 text-(--grayscale-neutral-100) leading-[18.5px] font-bold pt-3 mb-1'>{title}</p>
+            <p className='ml-4 text-[var(--base-white)] font-semibold leading-[24.3px] mb-3'>{desc}</p>
+        </div>
     )
 }
 
